@@ -1,13 +1,15 @@
 class Employee:
     company_name = "NEWBIE"
 
-def __init__(self,name,degis,sal):
-    self.name = name
-    self.degis = degis
-    self.sal = sal
 
-def welcome(self):
-    print("Welcome To NEWBIE",self.name)
+    def __init__(self,name,degis,sal):
+        self.name = name
+        self.degis = degis
+        self.sal = sal
+
+
+    def welcome(self):
+        print("Welcome To NEWBIE",self.name)
 
 e1 = Employee("Alisha","Asst. Manager",45000)
 e1.welcome()
