@@ -30,3 +30,7 @@ e3.showDetails()
 e4 = Employee("Pratik","Marketing Head",85000)
 e4.welcome()
 e4.showDetails()
+
+e5 = Employee("Aisha","Chief Executive",95000)
+e5.welcome()
+e5.showDetails()
